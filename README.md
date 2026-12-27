@@ -110,9 +110,7 @@ migrations/              Alembic
 
 ## Before you deploy
 
-- `SECRET_KEY`, `SECRET_KEY_ENCRYPTION` and `JWT_SECRET_KEY` fall back to values
-  that are public in this repository. Always set your own.
-- `docker-compose.yml` publishes the Valkey port without a password. Remove that
-  port or block it in the firewall.
+`SECRET_KEY`, `SECRET_KEY_ENCRYPTION` and `JWT_SECRET_KEY` fall back to values
+that are public in this repository. Always set your own.
 
 The rest is in [DEPLOYMENT.md](DEPLOYMENT.md).
